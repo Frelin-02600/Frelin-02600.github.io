@@ -1,2 +1,5 @@
-# Frelin-02600.github.io
-Site officiel de Mes Heures
+# Mes Heures
+
+Site de présentation de Mes Heures Collaborateurs et pages d’information.
+
+https://frelin-02600.github.io/
